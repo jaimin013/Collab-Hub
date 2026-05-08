@@ -1,0 +1,21 @@
+@inherits BaseComponent
+
+@*<CascadingValue Value="HubConnection">
+    @if(HubConnection != null)
+    {
+        @ChildContent
+    }
+</CascadingValue>*@
+
+@code{
+    [Parameter]
+    public RenderFragment ChildContent { get; set; }
+
+    protected override async Task OnInitializedAsync()
+    {
+        //new HubConnectionBuilder()
+        //    .WithUrl(NavigationManager.ToAbsoluteUri(SignalRConstants.NotificationEndpoint))
+        //    .Build();
+        //await HubConnection.StartAsync();
+    }
+}

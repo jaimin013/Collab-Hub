@@ -1,0 +1,15 @@
+@inherits BaseComponent
+
+<div>
+    @ChildContent
+</div>
+
+@code{
+    [Parameter]
+    public RenderFragment ChildContent { get; set; }
+
+    protected override async Task OnInitializedAsync()
+    {
+        
+    }
+}

@@ -1,0 +1,27 @@
+@page "/"
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] CollabHub</title>
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="~/css/site.css" />
+    <link rel="stylesheet" href="~/css/defaults.css" />
+    <link rel="stylesheet" href="~/css/LoadingScreen.css" />
+    <link rel="stylesheet" href="~/css/BlazorModalStyles.css" />
+    <link href="_content/Blazored.Modal/blazored-modal.css" rel="stylesheet" />
+    <link rel="stylesheet" href=@($"{TailwindSourceConstant.TailwindOutputPath}") />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>??</text></svg>">
+</head>
+<body class="from-sky-50 to-sky-200 grid h-screen place-content-center bg-gradient-to-b">
+    <component type="typeof(ClientApp)" render-mode="Server" />
+    <script src="_framework/blazor.server.js"></script>
+    <script src="_content/Blazored.Modal/blazored.modal.js"></script>
+</body>
+</html>
